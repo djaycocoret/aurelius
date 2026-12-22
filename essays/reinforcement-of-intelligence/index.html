@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#f6f1e5" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#1c1814" media="(prefers-color-scheme: dark)">
+    <title>The Reinforcement of Intelligence in Both Humans and Artificial Systems · a.</title>
+    <link rel="manifest" href="/aurelius/manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="32x32" href="/aurelius/static/icons/favicon-32.png">
+    <link rel="apple-touch-icon" href="/aurelius/static/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="aurelius">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <link rel="preload" href="/aurelius/static/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/aurelius/static/css/theme.css">
+    <link rel="stylesheet" href="/aurelius/static/css/style.css">
+    <script src="/aurelius/static/js/app.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <a class="logo" href="/aurelius/" aria-label="Index">a.</a>
+        <span class="topbar-title">aurelius</span>
+        <nav class="nav" aria-label="Main">
+            <a href="/aurelius/thoughts/">thoughts</a>
+            <a href="/aurelius/photos/">photos</a>
+            <a href="/aurelius/essays/" class="active">essays</a>
+            <a href="/aurelius/about/">about</a>
+        </nav>
+    </header>
+
+    <main class="content">
+<article class="essay" lang="en">
+    <header class="page-head">
+        <h1>The Reinforcement of Intelligence in Both Humans and Artificial Systems</h1>
+        <p class="subtitle">11-9-2026</p>
+    </header>
+    <div class="essay-body">
+        <p><em>Position paper — Psychology of AI, week 3</em></p>
+<p><strong>Abstract.</strong> This paper considers intelligence in both humans and artificial systems. Attention is given to generalisation in artificial systems. Historical perspectives which led to our current conception of intelligence are briefly discussed, after which a connection is made on how we currently test artificial systems. The <em>g</em>-factor model of intelligence is mentioned, and contrasted with the mutualism model. We apply this mutualism model to both humans and artificial systems. Finally, we propose a new way of optimising artificial intelligence as a field.</p>
+<p><em>Keywords: mutualism model, benchmarks, g-factor, generalisation, intelligence</em></p>
+<h2>Generalisation</h2>
+<p>Generalisation refers to the ability of any intelligent system to handle unseen tasks based on previous experience. In the paper by Chollet discussed here, two types of generalisation are distinguished.</p>
+<p><strong>System-centric generalisation</strong> refers to the ability of any system to handle tasks in unseen situations. However, in this view it is possible for the developer of the system to embed prior knowledge into the system in order for it to generalise well. For example, in image classification of animals, it might help generalisation to augment the data in certain ways (e.g., flipping the image or rotating the image slightly). It should be very clear that this system might not handle situations the developer has not thought of (e.g., when encountering a new class).</p>
+<p><strong>Developer-aware generalisation</strong> refers to the ability of any system to handle a task in an unseen situation <strong>for both the developer and the system</strong>. In the previously described example, this could mean that the system is capable of classifying previously unseen classes. Human infants, on the other hand, have the ability to successfully generalise to previously unseen categories when recognising them visually; when artificial systems apply the same strategy their performance increases [Ramirez2026]. One may also see this as system-centric generalisation where the developer is also part of the system.</p>
+<p>The goal of artificial intelligence as a research area, in our humble opinion, should be to create systems capable of learning without supervision — aligning more with developer-aware generalisation. More on this in the position below.</p>
+<h2>Chollet (2019)</h2>
+<p>Chollet argues that we need to measure intelligence in AI differently [Chollet2019]. He argues that our current conception of intelligence stems from two historical perspectives, which might not fit the current challenges in AI. Our current way of testing intelligence in artificial intelligence is being hindered by this assumption. Chollet proposes a new way of measuring intelligence, involving the testing of generalisation.</p>
+<p>One definition sees intelligence as a collection of task-specific things. According to this view, it should be possible to encode all of human knowledge in a database and make decisions based on rule-based systems. This view sees the mind as largely static, only capable of learning certain things. For example, in tic-tac-toe one can make a rule-based system that could either tie or win, but never lose. It was thought that human intelligence worked in a similar way.</p>
+<p>Another definition sees intelligence as the general ability to learn specific tasks. This view perceives the mind as something highly flexible, capable of turning experience into intelligent behaviour. For example, when making an image classifier, a deep neural network will learn from the experience (i.e., the dataset) in order to successfully classify images during inference. It was also thought that human intelligence worked in a similar way, albeit by different people.</p>
+<p>However, both of these views are considered to be incorrect in contemporary circles. Yet AI researchers seem to cling to the definition, resulting in shortcuts which might not help develop intelligent artificial systems. Both views actually hinder the research area of artificial intelligence.</p>
+<p>On one hand, our world is not static, so it should not be expected that human knowledge can be embedded in a static rule-based system. Additionally, human knowledge is not a static thing.</p>
+<p>On the other hand, the human mind does embed some abilities, picked up through evolution through natural selection, making the notion of a <em>blank slate</em> mind the other end of an extreme. For example, our need to procreate is not something which is learned.</p>
+<p>Yet benchmarks appear to test intelligence based on this <em>blank slate</em> notion of the mind — by using a randomly initialised neural network and giving it ample experience to learn intelligent behaviour. However, it does this with way more datapoints than humans do. Instead of asking ourselves how to make something intelligent, one ought to ask how one can make something intelligent using the least resources possible. These resources include an enormous amount of data, the power requirements of a small country (in some cases, such as the SotA LLMs), and some of the smartest people in the world guiding these systems towards higher benchmark scores. Given that developer-aware generalisation ought to be the goal of our research field, these resources inflate how intelligent these systems really are.</p>
+<p>Additionally, if the goal of artificial intelligence is human intelligence — which seems to use general intelligence to acquire specific skills — this general intelligence is considered the common cause of specific intelligent skills, also known as the <em>g</em>-factor.</p>
+<p>In our view, this paper makes a very good point: we are testing artificial intelligence wrong. We are building models without constraints similar to human intelligence, and we develop artificial intelligence specifically to score well on benchmarks.</p>
+<p>At the same time, however, this paper seems to inflate human intelligence as well. We, as humans, have the ability to do system-centric generalisation, yet we would not go as far as saying we possess developer-aware generalisation. It is true that humans have the ability to apply experiences from previous situations in previously unknown conditions. Yet our caregivers and culture embed much knowledge into us as well. Moreover, we are constrained by our biology, which also embeds evolutionary knowledge into us.</p>
+<h2>Van der Maas et al. (2014)</h2>
+<p>The authors offer an alternative to the <em>g</em>-factor model [VanderMaas2014]. The <em>g</em>-factor model assumes all measures of intelligence (e.g., test scores) have a common cause. This can be understood by factor analysis: the measures of intelligence have an underlying factor, or latent variable, that causes intelligence. This can be thought of as a general intelligence which causes specific skills to score high on a test.</p>
+<p>Yet the authors propose a new, in our opinion better, model: the <strong>mutualism model</strong>. In this model the measures of intelligence do not have an underlying factor, they simply correlate with each other. This can be understood by PCA: the measures of intelligence positively correlate with each other, but without an underlying cause. The <em>g</em>-factor we think we experience still exists, yet might just be a component which can be decomposed using the different measures of intelligence.</p>
+<p>These measures of intelligence in turn might positively reinforce each other. Intuitively this makes sense: access to books at a young age might positively reinforce a reading habit, which might give a child more context to place the things they get taught at elementary school, which leads to better test scores; conversely, smoking weed all day might cause someone to scroll on Instagram all day, which reinforces 'unintelligent' habits. Or more conceptually: having high social intelligence and high 'academic' intelligence might reinforce each other, since this person has better insight into what other people know, making it easier for them to reach out to colleagues, which helps them get better in 'academic' intelligence; practicing their 'academic' intelligence also forces them to collaborate, which reinforces their social intelligence.</p>
+<p>In this view, the measures of intelligence can be both causes and effects of each other; or perhaps merely variables influencing each other. This can turn learning into a feedback loop, where the measures of intelligence cause each other to increase, positively reinforcing each other. Meaning a measure of intelligence can also be something outside of a subject (e.g., amount of books, amount of degrees of grandparents) — this will be important later.</p>
+<p>This distributive model of intelligence, where the whole is greater than the sum of its parts, makes more sense to us than the <em>g</em>-factor model — especially when also considering the brain as a complex dynamical system.</p>
+<h2>The Measures of Intelligence in Humans and AI</h2>
+<p>Humans mainly learn from other humans; at an early age, from their caregivers. The intelligence of the caregivers can be thought of as a measure of intelligence, influencing the intelligence of the offspring.</p>
+<p>Moreover, humans learn through culture. For example, a culture might take pride in striving for new knowledge, which would make a subject read scientific articles and synthesise them by writing a position paper. This culture can be seen as a measure of intelligence, reinforcing other measures of intelligence in the subject.</p>
+<p>Lastly, humans have the ability to interact with and learn from their environment because of our biology. We have senses to understand the world, a body to interact with the world, capable of gathering experience. If we were a one-celled organism, we would not be capable of doing this to this extent. More importantly, we exhibit intelligent behaviour on a fairly small energy requirement, when compared to AI systems. Thus, our biology can also be seen as a measure of intelligence.</p>
+<p>These three aspects have the possibility to positively reinforce each other, as mentioned before. Many other aspects exist.</p>
+<p>Now let us consider artificial intelligence.</p>
+<p>Artificial intelligence gets made by a person, where the experience of the person impacts the quality of the system [black-magic]. If we were to consider the experience of the person developing the AI a measure of intelligence of the AI, then according to the mutualism model this would positively reinforce other measures of intelligence, such as a benchmark.</p>
+<p>The quality of a dataset impacts the performance of the model [Mohammed2025]. In the mutualism model, this can be seen as a measure of intelligence. In order for an AI system to be benchmarked, we argue that there should be some measure to consider how much information is stored in a dataset. Using that measure it is possible to compare models that were trained on different datasets. This would perhaps turn the field towards a direction of smarter models, instead of bigger models.</p>
+<p>Similar to our biology, the architecture of a model embeds some knowledge into the system. One might not want to use a logistic regression in a chatbot as the next-token predictor, or a large language model on a simple classification task. Because of this, we argue that there should be some measure to consider how complex the architecture of an AI is. If a relatively simple architecture can solve a complex problem, that should be considered an intelligent solution; the other way around, not so much. Moreover, we argue that energy consumption should be considered as well. An "AGI" model (we do not agree with these recent AGI claims) that uses the electricity of the city of Paris ought not to be considered as intelligent as a similar model running on a 5W battery.</p>
+<p>Our position can be summarised like this: in order for artificial intelligence to be considered intelligent, we ought to minimise the measures of intelligence that correlate with intelligence as much as possible. Simply using bigger models, more data, and more energy does not increase intelligence — it increases the <em>measure</em> of intelligence. We argue that intelligence is analogous to the magnitude of the principal component relative to the magnitude of the measures of intelligence, blending efficiency with intelligence.</p>
+<h2>References</h2>
+<ul>
+<li>[Chollet2019] Chollet, F. (2019). On the measure of intelligence.</li>
+<li>[VanderMaas2014] Van der Maas, H. L. J., et al. (2014). The mutualism model of intelligence.</li>
+<li>[Ramirez2026] Ramirez et al. (2026).</li>
+<li>[Mohammed2025] Mohammed et al. (2025).</li>
+<li>[black-magic] black-magic (as cited in the original).</li>
+</ul>
+    </div>
+    <p class="back-link"><a href="/aurelius/essays/">&larr; all essays</a></p>
+</article>
+    </main>
+
+    <footer class="footer">photographs, essays &amp; thoughts</footer>
+
+    <nav class="tabbar" aria-label="Main">
+        <a href="/aurelius/">index</a>
+        <a href="/aurelius/thoughts/">thoughts</a>
+        <a href="/aurelius/photos/">photos</a>
+        <a href="/aurelius/essays/" class="active">essays</a>
+        <a href="/aurelius/about/">about</a>
+    </nav>
+</body>
+</html>

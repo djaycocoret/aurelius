@@ -1,0 +1,55 @@
+/* copied from fasti @ 7ac55f0 (finance's theme): paper, ink and the font; + the lightbox, no money or category inks */
+/* Every colour and the font live here. style.css uses these variables and nothing else. */
+
+@font-face {
+    font-family: "EB Garamond";
+    src: url("../fonts/eb-garamond-latin-400-normal.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "EB Garamond";
+    src: url("../fonts/eb-garamond-latin-400-italic.woff2") format("woff2");
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+@font-face {
+    font-family: "EB Garamond";
+    src: url("../fonts/eb-garamond-latin-500-normal.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "EB Garamond";
+    src: url("../fonts/eb-garamond-latin-600-normal.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    color-scheme: light dark;
+
+    /* paper and ink */
+    --bg:        light-dark(#f6f1e5, #1c1814);   /* cream paper / umber-black by lamplight */
+    --ink:       light-dark(#40342a, #ece3d0);   /* umber / cream */
+    --ink-dim:   light-dark(rgba(64, 52, 42, 0.64), rgba(236, 227, 208, 0.62));
+    --rule:      light-dark(#40342a, rgba(236, 227, 208, 0.78));
+    --hairline:  light-dark(rgba(64, 52, 42, 0.22), rgba(236, 227, 208, 0.16));
+    --wash:      light-dark(rgba(64, 52, 42, 0.05), rgba(236, 227, 208, 0.05));
+    --accent:    light-dark(#274435, #9cc4a0);   /* links and hover */
+
+    /* white "mat" around each print */
+    --mat:        light-dark(#fffdf6, #25201b);
+    --mat-border: light-dark(rgba(64, 52, 42, 0.18), rgba(236, 227, 208, 0.12));
+    --shadow:     light-dark(rgba(64, 52, 42, 0.14), rgba(0, 0, 0, 0.45));
+
+    /* one print seen up close */
+    --lightbox-bg: light-dark(rgba(246, 241, 229, 0.97), rgba(28, 24, 20, 0.97));
+
+    /* typography */
+    --serif: "EB Garamond", "Garamond", "Apple Garamond", Georgia, serif;
+}

@@ -1,0 +1,322 @@
+/* copied from fasti @ 7ac55f0 (frame: top bar, tab bar, page head, footer); aurelius's gallery and essays */
+/* Layout and components. Colours come from theme.css. */
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 18px;
+    line-height: 1.5;
+    font-feature-settings: "liga" 1;
+}
+
+a { color: inherit; }
+a:hover { color: var(--accent); }
+
+h1, h2, h3 { font-weight: 500; margin: 0; }
+
+/* ---------------------------------------------------------------- top bar */
+
+.topbar {
+    border-top: 2px solid var(--rule);
+    border-bottom: 2px solid var(--rule);
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    gap: 16px;
+}
+.logo {
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--rule);
+    border-radius: 40%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+    text-decoration: none;
+    flex: none;
+}
+.topbar-title {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 22px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+.nav { display: flex; gap: 2px; align-items: center; }
+.nav a { text-decoration: none; font-size: 19px; padding: 4px 9px; transition: color 0.2s ease; }
+.nav a:hover, .nav a.active { color: var(--accent); font-style: italic; }
+
+/* ---------------------------------------------------------------- page */
+
+.content { max-width: 1000px; margin: 0 auto; padding: 20px; }
+
+.page-head {
+    border-top: 2px solid var(--rule);
+    border-bottom: 2px solid var(--rule);
+    margin: 8px 0 24px;
+    padding: 12px 0;
+    text-align: center;
+}
+.page-head h1 { font-size: 34px; letter-spacing: 0.02em; line-height: 1.2; text-wrap: balance; }
+.page-head .subtitle { color: var(--ink-dim); font-style: italic; margin: 2px 0 0; }
+
+.section-title {  /* as Milo's: the name on the left, "all" on the right */
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    font-size: 23px;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px;
+    margin: 36px 0 4px;
+}
+.section-title .more { font-size: 16px; font-weight: 400; font-style: italic; color: var(--ink-dim); text-decoration: none; }
+.empty { text-align: center; color: var(--ink-dim); font-style: italic; }
+
+.more-link, .back-link a { color: var(--ink-dim); text-decoration: none; font-style: italic; }
+.back-link { text-align: center; margin: 40px 0 0; }
+.back-link a, .more-link { display: inline-block; padding: 8px 4px; }
+
+.footer {
+    border-top: 2px solid var(--rule);
+    text-align: center;
+    padding: 16px;
+    color: var(--ink-dim);
+    font-style: italic;
+    margin-top: 60px;
+    font-size: 15px;
+}
+
+/* ---------------------------------------------------------------- essay lists */
+
+.feed-item { border-bottom: 1px solid var(--hairline); padding: 18px 4px; }
+.feed-title { text-decoration: none; font-size: 25px; line-height: 1.3; }
+.feed-title:hover { font-style: italic; }
+.feed-date { color: var(--ink-dim); font-size: 15px; font-style: italic; margin: 4px 0; }
+.feed-excerpt { margin: 6px 0 0; line-height: 1.6; }
+
+/* ---------------------------------------------------------------- thoughts (cards as Milo's) */
+
+.mat {
+    background: var(--mat);
+    border: 1px solid var(--mat-border);
+    box-shadow: 0 6px 18px var(--shadow);
+}
+.thoughts, .compose { max-width: 600px; margin-left: auto; margin-right: auto; }
+.thought {
+    background: var(--mat);
+    border: 1px solid var(--mat-border);
+    box-shadow: 0 6px 18px var(--shadow);
+    padding: 18px 20px 12px;
+    margin: 16px 0;
+}
+.thought-text { margin: 0; font-size: 21px; line-height: 1.45; white-space: pre-wrap; overflow-wrap: anywhere; }
+.thought-by {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 10px 0 0;
+    color: var(--ink-dim);
+    font-size: 14px;
+    font-style: italic;
+}
+
+/* a line from seneca: alone it is a cosign, under your own words a citation */
+.thought-kind { margin: 0 0 8px; color: var(--ink-dim); font-size: 14px; font-style: italic; }
+.thought-quote { margin: 0; font-size: 20px; line-height: 1.45; overflow-wrap: anywhere; }
+.thought-quote p { margin: 0; white-space: pre-wrap; }
+.thought-quote cite { display: block; margin-top: 8px; color: var(--ink-dim); font-size: 15px; font-style: normal; }
+.thought-quote .book { font-style: italic; }
+.thought-quote.cited {
+    margin-top: 12px;
+    padding: 12px 14px;
+    background: var(--wash);
+    border-left: 2px solid var(--rule);
+    font-size: 18px;
+}
+
+.compose { padding: 14px 20px; margin-bottom: 28px; }
+.compose textarea {
+    display: block;
+    width: 100%;
+    font: inherit;
+    font-size: 21px;
+    color: var(--ink);
+    background: none;
+    border: 0;
+    border-bottom: 1px solid var(--hairline);
+    border-radius: 0;
+    padding: 4px 0 8px;
+    resize: none;
+}
+.compose textarea:focus { outline: none; border-bottom-color: var(--accent); }
+.compose-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; }
+.compose-foot a { color: var(--ink-dim); font-size: 15px; font-style: italic; text-decoration: none; }
+.btn {
+    font: inherit;
+    font-size: 17px;
+    color: var(--bg);
+    background: var(--ink);
+    border: 1px solid var(--rule);
+    padding: 6px 22px;
+    cursor: pointer;
+}
+.btn:active { background: var(--accent); border-color: var(--accent); }
+button.quiet { font: inherit; font-size: 15px; font-style: italic; color: var(--ink-dim); background: none; border: 0; padding: 8px 0 0; }
+.note { text-align: center; font-style: italic; }
+
+/* ---------------------------------------------------------------- album grid */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 28px;
+    margin: 24px 0;
+}
+.grid-card { text-decoration: none; display: flex; flex-direction: column; min-width: 0; }
+.grid-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border: 1px solid var(--mat-border);
+    box-shadow: 0 6px 18px var(--shadow);
+    margin-bottom: 8px;
+    transition: transform 0.4s ease;
+}
+.grid-card:hover img { transform: translateY(-4px); }
+.grid-card-title { font-size: 20px; line-height: 1.3; }
+.grid-card-date { color: var(--ink-dim); font-size: 14px; font-style: italic; }
+
+/* ---------------------------------------------------------------- an album: hanging prints */
+
+.print { text-align: center; margin-top: 90px; margin-bottom: 90px; }
+.print img {
+    max-width: 100%;
+    max-height: 85vh;
+    width: auto;
+    height: auto;
+    cursor: zoom-in;
+    background: var(--mat);
+    border: 1px solid var(--mat-border);
+    padding: 10px;                 /* the mat */
+    box-shadow: 0 8px 22px var(--shadow);
+}
+.pos-0 { margin-left: 12%; margin-right: 22%; }
+.pos-1 { margin-left: 28%; margin-right: 8%;  margin-top: 130px; }
+.pos-2 { margin-left: 6%;  margin-right: 30%; margin-top: 70px;  margin-bottom: 130px; }
+.pos-3 { margin-left: 24%; margin-right: 18%; margin-top: 140px; }
+.pos-4 { margin-left: 10%; margin-right: 26%; margin-top: 60px;  margin-bottom: 140px; }
+.pos-5 { margin-left: 30%; margin-right: 10%; margin-top: 110px; }
+
+/* ---------------------------------------------------------------- essay body */
+
+.essay-body {
+    max-width: 680px;
+    margin: 20px auto;
+    font-size: 19px;
+    line-height: 1.7;
+    text-align: justify;
+    hyphens: auto;
+    overflow-wrap: break-word;
+}
+.essay-body h2, .essay-body h3 { text-align: left; margin: 1.4em 0 0.5em; line-height: 1.3; }
+.essay-body a { color: var(--accent); }
+.essay-body blockquote {
+    border-left: 2px solid var(--rule);
+    margin-left: 0;
+    padding-left: 20px;
+    font-style: italic;
+    color: var(--ink-dim);
+}
+.essay-body code {
+    font-family: "SF Mono", Menlo, monospace;
+    font-size: 15px;
+    background: var(--wash);
+    padding: 2px 6px;
+}
+.essay-body pre { overflow-x: auto; }
+.essay-body table { display: block; overflow-x: auto; border-collapse: collapse; }
+.essay-body th, .essay-body td { border-bottom: 1px solid var(--hairline); padding: 4px 10px; }
+
+/* ---------------------------------------------------------------- one print up close */
+
+.lightbox[hidden] { display: none; }   /* author display:flex would override the hidden attribute */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: var(--lightbox-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: zoom-out;
+    touch-action: pinch-zoom;
+}
+.lightbox img {
+    max-width: 94vw;
+    max-height: calc(92dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+    background: var(--mat);
+    border: 1px solid var(--mat-border);
+    padding: 8px;
+    box-shadow: 0 18px 50px var(--shadow);
+}
+.lightbox button {
+    position: absolute;
+    background: none;
+    border: 0;
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 42px;
+    line-height: 1;
+    padding: 10px 16px;
+    cursor: pointer;
+}
+.lightbox-close { top: calc(6px + env(safe-area-inset-top)); right: 8px; }
+.lightbox-prev { left: 4px; top: 50%; transform: translateY(-50%); }
+.lightbox-next { right: 4px; top: 50%; transform: translateY(-50%); }
+body.looking { overflow: hidden; }
+
+/* ---------------------------------------------------------------- bottom tab bar (phone) */
+
+.tabbar { display: none; }
+
+@media (max-width: 760px) {
+    body { font-size: 17px; padding-bottom: calc(60px + env(safe-area-inset-bottom)); }
+    .topbar { padding: 10px 14px; padding-top: calc(10px + env(safe-area-inset-top)); }
+    .topbar .nav { display: none; }
+    .topbar-title { font-size: 20px; }
+
+    .tabbar {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        position: fixed;
+        left: 0; right: 0; bottom: 0;
+        z-index: 10;
+        background: var(--bg);
+        border-top: 2px solid var(--rule);
+        padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
+    }
+    .tabbar a { text-align: center; text-decoration: none; padding: 9px 0; }
+    .tabbar a.active { color: var(--accent); font-style: italic; }
+
+    .content { padding: 14px; }
+    .page-head h1 { font-size: 28px; }
+    .essay-body { text-align: left; }
+    .grid { grid-template-columns: repeat(2, 1fr); gap: 20px 12px; }
+    .grid-card-title { font-size: 17px; }
+
+    .print, .pos-0, .pos-1, .pos-2, .pos-3, .pos-4, .pos-5 { margin: 34px 0; }
+    .print img { padding: 7px; }
+    .lightbox-prev, .lightbox-next { display: none; }   /* swipe instead */
+    .footer { margin-bottom: 8px; }
+}
